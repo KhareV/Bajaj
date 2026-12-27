@@ -4,6 +4,7 @@ Date: 2025-08-05 18:38:47 UTC | User: vkhare2909
 ULTRA OPTIMIZED VERSION: 11 strategic questions with 95%+ accuracy validation in <5 minutes
 """
 
+import os
 import requests
 import time
 import json
@@ -51,7 +52,7 @@ class UltraStreamlinedTester:
     
     def __init__(self, base_url: str = "http://localhost:8000"):
         self.base_url = base_url
-        self.bearer_token = "fff018ce90c02cb0554e8968e827c7696a7304b28ba190b9cace6236579f7258"
+        self.bearer_token = os.environ["BEARER_TOKEN"]
         
         # PRIMARY TEST DOCUMENT
         self.primary_document = DocumentInfo(
